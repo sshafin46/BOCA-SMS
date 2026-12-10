@@ -1,0 +1,32 @@
+{
+    "name": "boca/sms",
+    "description": "Patient messaging (SMS + WhatsApp) module for the BOCA Pharmacy Group PMP.",
+    "type": "library",
+    "version": "1.0.0",
+    "license": "proprietary",
+    "require": {
+        "php": "^8.1",
+        "illuminate/support": "^10.0|^11.0|^12.0|^13.0",
+        "illuminate/database": "^10.0|^11.0|^12.0|^13.0",
+        "illuminate/http": "^10.0|^11.0|^12.0|^13.0",
+        "illuminate/routing": "^10.0|^11.0|^12.0|^13.0",
+        "illuminate/view": "^10.0|^11.0|^12.0|^13.0",
+        "illuminate/console": "^10.0|^11.0|^12.0|^13.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Boca\\Sms\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Boca\\Sms\\SmsServiceProvider"
+            ],
+            "aliases": {
+                "Sms": "Boca\\Sms\\Facades\\Sms"
+            }
+        }
+    },
+    "minimum-stability": "stable"
+}
