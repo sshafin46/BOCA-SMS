@@ -1,6 +1,6 @@
 # BOCA SMS demo on Render (or any Docker host).
 # Builds the demo Laravel app in /app/demo with the SMS module from /app/packages.
-FROM php:8.3-cli
+FROM php:8.4-cli
 
 RUN apt-get update \
     && apt-get install -y --no-install-recommends git unzip \
