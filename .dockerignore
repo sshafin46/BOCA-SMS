@@ -1,0 +1,11 @@
+.git
+docs
+brand
+demo/vendor
+demo/node_modules
+demo/.env
+demo/database/database.sqlite
+demo/storage/logs/*
+demo/storage/framework/cache/*
+demo/storage/framework/sessions/*
+demo/storage/framework/views/*
